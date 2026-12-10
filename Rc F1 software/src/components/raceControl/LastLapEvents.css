@@ -1,0 +1,132 @@
+.events-panel-container {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-card);
+  border-radius: var(--radius-lg);
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+}
+
+.events-header {
+  padding: 8px 14px;
+  background-color: rgba(0, 0, 0, 0.2);
+  border-bottom: 1px solid var(--border-card);
+  height: 34px;
+  display: flex;
+  align-items: center;
+}
+
+.events-title {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: #8B93A7;
+  text-transform: uppercase;
+}
+
+/* Table Header Row */
+.events-table-header {
+  display: flex;
+  align-items: center;
+  padding: 6px 14px;
+  background-color: rgba(0, 0, 0, 0.3);
+  border-bottom: 1px solid var(--border-card);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: #8B93A7;
+  text-transform: uppercase;
+}
+
+/* Table Columns Proportions */
+.col-time {
+  width: 90px;
+  flex-shrink: 0;
+}
+
+.col-driver {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.col-lap {
+  width: 60px;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+.col-lap-time {
+  width: 90px;
+  text-align: right;
+  flex-shrink: 0;
+}
+
+/* Table Rows Body */
+.events-table-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+}
+
+.event-row {
+  display: flex;
+  align-items: center;
+  padding: 8px 14px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+  font-size: 12px;
+  color: #FFFFFF;
+  transition: background-color 0.15s ease;
+}
+
+.event-row:hover {
+  background-color: rgba(255, 255, 255, 0.03);
+}
+
+.driver-color-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+.driver-name-text {
+  font-weight: 700;
+  color: #FFFFFF;
+}
+
+.color-name-tag {
+  color: #8B93A7;
+  font-weight: 500;
+  font-size: 11px;
+}
+
+.events-empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  color: #64748B;
+  text-align: center;
+  gap: 4px;
+}
+
+.empty-clock-icon {
+  margin-bottom: 4px;
+}
+
+.no-events-text {
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: #8B93A7;
+}
+
+.no-events-subtext {
+  font-size: 10px;
+}

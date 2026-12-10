@@ -1,0 +1,249 @@
+.top-race-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  flex-shrink: 0;
+}
+
+.top-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-card);
+  border-radius: var(--radius-md);
+  padding: 8px 14px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 60px;
+}
+
+.card-race-name {
+  flex: 1.4;
+  min-width: 160px;
+}
+
+.card-race-num {
+  width: 80px;
+  align-items: center;
+  text-align: center;
+}
+
+.card-direction {
+  min-width: 130px;
+  align-items: flex-start;
+}
+
+.card-target-laps {
+  width: 100px;
+  align-items: center;
+  text-align: center;
+}
+
+.top-card-label {
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: #8B93A7;
+  text-transform: uppercase;
+}
+
+.top-card-value {
+  font-size: 15px;
+  font-weight: 800;
+  color: #FFFFFF;
+  letter-spacing: 0.02em;
+}
+
+.race-name-value-wrapper {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-top: 2px;
+}
+
+.red-accent-underline {
+  height: 2px;
+  width: 100%;
+  background-color: var(--accent-red);
+  border-radius: 1px;
+  margin-top: 3px;
+  box-shadow: 0 0 6px rgba(225, 6, 0, 0.4);
+}
+
+/* Central Timer Card */
+.top-card-timer {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-card);
+  border-radius: var(--radius-md);
+  padding: 6px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex: 1.8;
+  min-width: 200px;
+  height: 60px;
+}
+
+.timer-status-header {
+  margin-bottom: 2px;
+}
+
+.status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.status-pill-green {
+  color: #10B981;
+}
+
+.status-pill-amber {
+  color: #F59E0B;
+}
+
+.status-pill-red {
+  color: #E10600;
+}
+
+.status-pill-gray {
+  color: #64748B;
+}
+
+.timer-digits {
+  font-family: var(--font-mono);
+  font-size: 24px;
+  font-weight: 800;
+  color: #FFFFFF;
+  letter-spacing: 1px;
+  line-height: 1;
+}
+
+.timer-caption {
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: #64748B;
+  margin-top: 3px;
+  text-transform: uppercase;
+}
+
+/* Direction Graphic */
+.direction-display {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin-top: 2px;
+}
+
+.direction-text {
+  font-size: 13px;
+  font-weight: 700;
+  color: #FFFFFF;
+}
+
+.direction-arrow-graphic {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  width: 100%;
+}
+
+.arrow-line {
+  flex: 1;
+  height: 2px;
+  background: linear-gradient(90deg, rgba(255,255,255,0.2) 0%, rgba(255,255,255,0.8) 100%);
+  border-radius: 1px;
+}
+
+.arrow-head {
+  font-size: 8px;
+  color: #FFFFFF;
+  margin-left: -2px;
+  animation: slideArrow 1.5s infinite linear;
+}
+
+@keyframes slideArrow {
+  0% { transform: translateX(-4px); opacity: 0.5; }
+  50% { transform: translateX(2px); opacity: 1; }
+  100% { transform: translateX(-4px); opacity: 0.5; }
+}
+
+/* Action Button Container */
+.top-card-action {
+  display: flex;
+  align-items: center;
+}
+
+.end-race-top-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 0 16px;
+  height: 44px;
+  background-color: rgba(225, 6, 0, 0.12);
+  border: 1px solid var(--accent-red);
+  border-radius: var(--radius-md);
+  color: #FFFFFF;
+  font-size: 13px;
+  font-weight: 700;
+  transition: all 0.2s ease;
+}
+
+.end-race-top-btn:hover {
+  background-color: var(--accent-red);
+  box-shadow: 0 0 14px var(--accent-red-glow);
+}
+
+.new-race-top-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 0 18px;
+  height: 44px;
+  background-color: var(--status-green);
+  border: 1px solid var(--status-green);
+  border-radius: var(--radius-md);
+  color: #000000;
+  font-size: 13px;
+  font-weight: 800;
+  transition: all 0.2s ease;
+}
+
+.new-race-top-btn:hover {
+  background-color: #0D9668;
+}
+
+/* Window Chrome Controls */
+.window-chrome-controls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-left: 6px;
+  padding: 0 4px;
+}
+
+.window-control-btn {
+  color: #64748B;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  transition: color 0.15s ease;
+}
+
+.window-control-btn:hover {
+  color: #FFFFFF;
+}
+
+.close-btn:hover {
+  color: #E10600;
+}

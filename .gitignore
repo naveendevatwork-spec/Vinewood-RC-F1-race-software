@@ -1,0 +1,25 @@
+# Python caches & logs
+__pycache__/
+*.py[cod]
+*$py.class
+*.log
+
+# Node & Electron build outputs (exceeds GitHub 100MB limit)
+node_modules/
+Rc F1 software/node_modules/
+Rc F1 software/dist/
+Rc F1 software/dist-ssr/
+Rc F1 software/release/
+Rc F1 software/release-temp/
+
+# Large local ML training data, runs & race replay recordings
+dataset/
+vinewood model training/
+runs/
+replays/
+*.lnk
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.local

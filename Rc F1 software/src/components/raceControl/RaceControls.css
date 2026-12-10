@@ -1,0 +1,113 @@
+.race-controls-container {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-card);
+  border-radius: var(--radius-lg);
+  display: flex;
+  flex-direction: column;
+  height: 110px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.controls-header {
+  padding: 6px 14px;
+  background-color: rgba(0, 0, 0, 0.2);
+  border-bottom: 1px solid var(--border-card);
+  height: 28px;
+  display: flex;
+  align-items: center;
+}
+
+.controls-title {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: #8B93A7;
+  text-transform: uppercase;
+}
+
+.controls-body {
+  padding: 8px 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1;
+  justify-content: center;
+}
+
+/* Row of 3 Solid Buttons */
+.primary-buttons-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+}
+
+.ctrl-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 800;
+  border-radius: var(--radius-md);
+  transition: all 0.15s ease;
+  height: 38px;
+}
+
+.ctrl-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* Resume (Solid Green) */
+.btn-resume {
+  flex: 1;
+  background-color: #10B981;
+  color: #FFFFFF;
+}
+
+.btn-resume:not(:disabled):hover {
+  background-color: #0D9668;
+  box-shadow: 0 4px 12px rgba(16, 185, 129, 0.3);
+}
+
+/* Pause (Solid Amber/Gold) */
+.btn-pause {
+  flex: 1;
+  background-color: #D97706;
+  color: #FFFFFF;
+}
+
+.btn-pause:not(:disabled):hover {
+  background-color: #B45309;
+  box-shadow: 0 4px 12px rgba(217, 119, 6, 0.3);
+}
+
+/* End Race (Solid Red) */
+.btn-end {
+  flex: 1;
+  background-color: #E10600;
+  color: #FFFFFF;
+}
+
+.btn-end:not(:disabled):hover {
+  background-color: #C40500;
+  box-shadow: 0 4px 12px rgba(225, 6, 0, 0.3);
+}
+
+/* Full-width Outlined Restart Button */
+.btn-restart {
+  width: 100%;
+  height: 32px;
+  background-color: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(59, 130, 246, 0.4);
+  color: #3B82F6;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.btn-restart:not(:disabled):hover {
+  background-color: rgba(59, 130, 246, 0.1);
+  border-color: #3B82F6;
+}

@@ -1,0 +1,317 @@
+.standings-panel-container {
+  background: linear-gradient(180deg, #0D111A 0%, #070A10 100%);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 14px;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.55);
+}
+
+/* Top LIVE STANDINGS Bar */
+.standings-header-bar {
+  position: relative;
+  display: flex;
+  align-items: center;
+  padding: 7px 14px 8px 14px;
+  background: linear-gradient(90deg, rgba(240, 0, 0, 0.1) 0%, rgba(11, 15, 24, 0.96) 55%);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.live-standings-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.live-red-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #FF1E1E;
+  box-shadow: 0 0 8px #FF1E1E, 0 0 14px rgba(240, 0, 0, 0.85);
+}
+
+.panel-title-label {
+  font-family: var(--font-display);
+  font-size: 12px;
+  font-style: italic;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: #F8FAFC;
+  text-transform: uppercase;
+}
+
+.header-accent-line {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 52%;
+  height: 2px;
+  background: linear-gradient(90deg, #F00000 0%, #FF3B30 70%, transparent 100%);
+  box-shadow: 0 0 8px rgba(240, 0, 0, 0.7);
+}
+
+/* Main DRIVER STANDINGS Motorsport Hero Header */
+.f1-standings-banner {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 12px 14px 11px 14px;
+  background: radial-gradient(circle at 22% 30%, rgba(255, 255, 255, 0.04) 0%, rgba(7, 10, 16, 0.98) 68%);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.09);
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.banner-bg-graphics {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.f1-banner-main-row {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+}
+
+.f1-checkered-emblem {
+  width: 34px;
+  height: 21px;
+  flex-shrink: 0;
+  filter: drop-shadow(0 2px 6px rgba(240, 0, 0, 0.35));
+}
+
+.banner-slash {
+  width: 2px;
+  height: 20px;
+  background: linear-gradient(180deg, transparent 0%, #F00000 30%, #F00000 70%, transparent 100%);
+  transform: skewX(-18deg);
+  flex-shrink: 0;
+}
+
+.banner-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 800;
+  font-style: italic;
+  letter-spacing: 0.04em;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.title-white {
+  color: #FFFFFF;
+}
+
+.title-red {
+  color: #F00000;
+  text-shadow: 0 0 14px rgba(240, 0, 0, 0.35);
+}
+
+.f1-banner-sub-row {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 92%;
+}
+
+.sub-hairline {
+  flex: 1;
+  height: 1px;
+}
+
+.sub-hairline.left {
+  background: linear-gradient(90deg, transparent 0%, rgba(255, 255, 255, 0.45) 100%);
+}
+
+.sub-hairline.right {
+  background: linear-gradient(90deg, rgba(255, 255, 255, 0.45) 0%, transparent 100%);
+}
+
+.banner-subtitle {
+  font-family: var(--font-display);
+  font-size: 10px;
+  font-style: italic;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: #E2E8F0;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+/* Standings Cards List */
+.standings-list {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  padding: 10px 11px;
+  overflow-y: auto;
+  position: relative;
+  min-height: 0;
+}
+
+.standings-team-row {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+  min-height: 46px;
+  max-height: 68px;
+  padding-right: 10px;
+  border-radius: 9px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  overflow: hidden;
+  transition: transform 0.18s ease, box-shadow 0.2s ease, filter 0.18s ease;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.22);
+}
+
+.standings-team-row:hover {
+  transform: translateX(3px);
+  filter: brightness(1.06);
+}
+
+/* Left Angled Bright Red Position Slab */
+.rank-badge-red {
+  width: 48px;
+  height: 100%;
+  background: linear-gradient(180deg, #FF1A1A 0%, #BD0000 100%);
+  color: #FFFFFF;
+  font-family: var(--font-display);
+  font-size: 23px;
+  font-style: italic;
+  font-weight: 900;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-right: 6px;
+  flex-shrink: 0;
+  clip-path: polygon(0 0, 100% 0, 78% 100%, 0 100%);
+  filter: drop-shadow(3px 0 6px rgba(0, 0, 0, 0.5));
+}
+
+/* Driver Name & Car Color */
+.driver-name-wrapper {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 1px;
+}
+
+.driver-name-text {
+  font-family: var(--font-display);
+  font-size: 17px;
+  font-style: italic;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  line-height: 1.05;
+  text-transform: uppercase;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.driver-color-subtitle {
+  font-family: var(--font-display);
+  font-size: 10.5px;
+  font-style: italic;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  line-height: 1.1;
+  text-transform: uppercase;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Right Rounded Glowing Red Lap Counter Badge */
+.points-pill-red {
+  min-width: 62px;
+  height: 32px;
+  padding: 0 10px;
+  background: linear-gradient(180deg, #FF2424 0%, #C80000 100%);
+  border: 1px solid rgba(255, 160, 160, 0.4);
+  border-radius: 7px;
+  color: #FFFFFF;
+  font-family: var(--font-display);
+  font-size: 15px;
+  font-style: italic;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.55), 0 0 12px rgba(240, 0, 0, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.32);
+  flex-shrink: 0;
+}
+
+/* Empty Overlay */
+.standings-idle-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(11, 15, 24, 0.88);
+  backdrop-filter: blur(4px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+  z-index: 5;
+}
+
+.empty-trophy {
+  color: #F59E0B;
+  margin-bottom: 8px;
+}
+
+.standings-idle-overlay h4 {
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: #FFFFFF;
+  margin-bottom: 4px;
+}
+
+.standings-idle-overlay p {
+  font-size: 11px;
+  color: #64748B;
+  margin-bottom: 14px;
+}
+
+.setup-race-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 14px;
+  background-color: rgba(240, 0, 0, 0.15);
+  border: 1px solid #F00000;
+  border-radius: var(--radius-md);
+  color: #FFFFFF;
+  font-size: 11px;
+  font-weight: 700;
+  transition: all 0.2s ease;
+}
+
+.setup-race-btn:hover {
+  background-color: #F00000;
+}
